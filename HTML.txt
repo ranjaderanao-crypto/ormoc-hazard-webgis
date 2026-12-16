@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ormoc City Hazard &amp; Evacuation WebGIS</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>Ormoc City Hazard &amp; Evacuation WebGIS</h1>
+      <p class="subtitle">Flood Zones, Landslide-Prone Areas &amp; Designated Evacuation Centers (Leyte)</p>
+    </div>
+    <div id="status-banner" class="status-banner" role="status">Loading Ormoc City GeoJSON...</div>
+  </header>
+
+  <main class="workspace">
+    <section class="map-panel" aria-label="Interactive Hazard Map">
+      <div id="map"></div>
+    </section>
+
+    <aside class="sidebar" aria-label="Map Legend and Controls">
+      <h2>Map Legend</h2>
+      <ul class="legend-list">
+        <li>
+          <span class="swatch swatch-high"></span>
+          <span><strong>High Risk</strong> — Red</span>
+        </li>
+        <li>
+          <span class="swatch swatch-moderate"></span>
+          <span><strong>Moderate Risk</strong> — Orange</span>
+        </li>
+        <li>
+          <span class="swatch swatch-low"></span>
+          <span><strong>Low Risk</strong> — Green</span>
+        </li>
+        <li>
+          <span class="swatch swatch-evac"></span>
+          <span><strong>Evacuation Center</strong> — Blue</span>
+        </li>
+        <li>
+          <span class="swatch swatch-ref"></span>
+          <span><strong>Reference Point</strong> — Ormoc City Hall</span>
+        </li>
+      </ul>
+
+      <div class="info-box">
+        <h3>Study Area Notes</h3>
+        <p>
+          Centered on <strong>Ormoc City, Leyte</strong>. Click any marker to inspect its location name,
+          feature type, risk level, coordinates, and capacity/remarks.
+        </p>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <span>Ormoc City DRRM WebGIS Capstone</span>
+    <span>Basemaps: OpenStreetMap &amp; Esri World Imagery</span>
+  </footer>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <script src="./script.js"></script>
+</body>
+</html>

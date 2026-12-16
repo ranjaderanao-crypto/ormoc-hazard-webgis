@@ -1,0 +1,229 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-01",
+        "name": "Anilao River Lowland Zone",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Recurring riverbank overflow near Anilao River; verify flood depth with CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6112, 11.0048]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-02",
+        "name": "Malbasag Creek Flood Zone",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "capacity_or_notes": "Low-lying urban drainage corridor along Malbasag flank; verify flood depth with CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6018, 11.0094]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-03",
+        "name": "Cogon Combado Flood Pocket",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Ponding during intense rainfall; verify drainage capacity with City Engineering"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6054, 11.0185]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-04",
+        "name": "San Pablo Coastal Flood Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Coastal and lower-elevation runoff zone; verify storm/flood threshold with CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6145, 11.0132]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-05",
+        "name": "Ipil Lowland Flood Area",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "capacity_or_notes": "Occasional surface runoff in low pockets; verify with CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.621, 10.9965]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-06",
+        "name": "Tongonan Upland Slope Zone",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Steep upland terrain in Tongonan area; verify rain-induced landslide susceptibility"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.682, 11.124]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-07",
+        "name": "Cabintan Ridge Slope Zone",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "capacity_or_notes": "Elevated hillside slope prone to saturation; verify slope stability with MGB/CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.695, 11.068]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-08",
+        "name": "Liberty Hillside Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate slope segment; verify tension cracks and slope status with CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.642, 11.0785]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-09",
+        "name": "Mahayag Upland Slope Area",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "capacity_or_notes": "Moderate upland incline; verify rain-induced landslide rating with CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.668, 11.045]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-10",
+        "name": "Valencia Foothill Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "capacity_or_notes": "Gentle foothill slope; verify local drainage and slope condition with CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.634, 11.031]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-11",
+        "name": "Ormoc City Superdome Evacuation Hub",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Designated major evacuation facility; capacity TBD - Verify with Ormoc CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6068, 11.0078]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-12",
+        "name": "New Ormoc City Hall Grounds & Covered Area",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Civic/LGU emergency staging & shelter site; capacity TBD - Verify with Ormoc CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6051, 11.0246]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-13",
+        "name": "Danhug Evacuation Center",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Brgy. Danhug evacuation facility; capacity TBD - Verify with Ormoc CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.5945, 11.0162]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-14",
+        "name": "Ormoc City Central School Evacuation Site",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "School-based shelter facility; capacity TBD - Verify DepEd/CDRRMO shelter list"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6059, 11.0069]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-15",
+        "name": "Ipil National High School Evacuation Site",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Eastern/southern sector shelter facility; capacity TBD - Verify DepEd/CDRRMO shelter list"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6188, 10.9982]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ORM-16",
+        "name": "Valencia Barangay Hall & Covered Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "capacity_or_notes": "Northern upland shelter point; capacity TBD - Verify with Brgy. & CDRRMO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [124.6328, 11.0302]
+      }
+    }
+  ]
+}
