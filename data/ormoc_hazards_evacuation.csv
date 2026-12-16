@@ -3,12 +3,12 @@ ORM-01,Anilao River Lowland Zone,Flood,High,11.0048,124.6112,Recurring riverbank
 ORM-02,Malbasag Creek Flood Zone,Flood,High,11.0094,124.6018,Low-lying urban drainage corridor along Malbasag flank; verify flood depth with CDRRMO
 ORM-03,Cogon Combado Flood Pocket,Flood,Moderate,11.0185,124.6054,Ponding during intense rainfall; verify drainage capacity with City Engineering
 ORM-04,San Pablo Coastal Flood Zone,Flood,Moderate,11.0132,124.6145,Coastal and lower-elevation runoff zone; verify storm/flood threshold with CDRRMO
-ORM-05,Ipil Lowland Flood Area,Flood,Low,10.9965,124.6210,Occasional surface runoff in low pockets; verify with CDRRMO
-ORM-06,Tongonan Upland Slope Zone,Landslide,High,11.1240,124.6820,Steep upland terrain in Tongonan area; verify rain-induced landslide susceptibility
-ORM-07,Cabintan Ridge Slope Zone,Landslide,High,11.0680,124.6950,Elevated hillside slope prone to saturation; verify slope stability with MGB/CDRRMO
-ORM-08,Liberty Hillside Zone,Landslide,Moderate,11.0785,124.6420,Moderate slope segment; verify tension cracks and slope status with CDRRMO
-ORM-09,Mahayag Upland Slope Area,Landslide,Moderate,11.0450,124.6680,Moderate upland incline; verify rain-induced landslide rating with CDRRMO
-ORM-10,Valencia Foothill Zone,Landslide,Low,11.0310,124.6340,Gentle foothill slope; verify local drainage and slope condition with CDRRMO
+ORM-05,Ipil Lowland Flood Area,Flood,Low,10.9965,124.621,Occasional surface runoff in low pockets; verify with CDRRMO
+ORM-06,Tongonan Upland Slope Zone,Landslide,High,11.124,124.682,Steep upland terrain in Tongonan area; verify rain-induced landslide susceptibility
+ORM-07,Cabintan Ridge Slope Zone,Landslide,High,11.068,124.695,Elevated hillside slope prone to saturation; verify slope stability with MGB/CDRRMO
+ORM-08,Liberty Hillside Zone,Landslide,Moderate,11.0785,124.642,Moderate slope segment; verify tension cracks and slope status with CDRRMO
+ORM-09,Mahayag Upland Slope Area,Landslide,Moderate,11.045,124.668,Moderate upland incline; verify rain-induced landslide rating with CDRRMO
+ORM-10,Valencia Foothill Zone,Landslide,Low,11.031,124.634,Gentle foothill slope; verify local drainage and slope condition with CDRRMO
 ORM-11,Ormoc City Superdome Evacuation Hub,Evacuation Center,Safe,11.0078,124.6068,Designated major evacuation facility; capacity TBD - Verify with Ormoc CDRRMO
 ORM-12,New Ormoc City Hall Grounds & Covered Area,Evacuation Center,Safe,11.0246,124.6051,Civic/LGU emergency staging & shelter site; capacity TBD - Verify with Ormoc CDRRMO
 ORM-13,Danhug Evacuation Center,Evacuation Center,Safe,11.0162,124.5945,Brgy. Danhug evacuation facility; capacity TBD - Verify with Ormoc CDRRMO
