@@ -12,58 +12,111 @@
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div>
-      <h1>Ormoc City Hazard &amp; Evacuation WebGIS</h1>
-      <p class="subtitle">Flood Zones, Landslide-Prone Areas &amp; Designated Evacuation Centers (Leyte)</p>
-    </div>
-    <div id="status-banner" class="status-banner" role="status">Loading Ormoc City GeoJSON...</div>
-  </header>
-
-  <main class="workspace">
-    <section class="map-panel" aria-label="Interactive Hazard Map">
-      <div id="map"></div>
-    </section>
-
-    <aside class="sidebar" aria-label="Map Legend and Controls">
-      <h2>Map Legend</h2>
-      <ul class="legend-list">
-        <li>
-          <span class="swatch swatch-high"></span>
-          <span><strong>High Risk</strong> — Red</span>
-        </li>
-        <li>
-          <span class="swatch swatch-moderate"></span>
-          <span><strong>Moderate Risk</strong> — Orange</span>
-        </li>
-        <li>
-          <span class="swatch swatch-low"></span>
-          <span><strong>Low Risk</strong> — Green</span>
-        </li>
-        <li>
-          <span class="swatch swatch-evac"></span>
-          <span><strong>Evacuation Center</strong> — Blue</span>
-        </li>
-        <li>
-          <span class="swatch swatch-ref"></span>
-          <span><strong>Reference Point</strong> — Ormoc City Hall</span>
-        </li>
-      </ul>
-
-      <div class="info-box">
-        <h3>Study Area Notes</h3>
-        <p>
-          Centered on <strong>Ormoc City, Leyte</strong>. Click any marker to inspect its location name,
-          feature type, risk level, coordinates, and capacity/remarks.
-        </p>
+  <div class="app-shell">
+    <aside class="control-sidebar" aria-label="Dashboard Controls">
+      <div class="brand-header">
+        <span class="badge">DRRM WEBGIS &bull; REGION VIII</span>
+        <h1>Ormoc City Hazard &amp; Evacuation Map</h1>
+        <p>Interactive Spatial Decision Support System for Flood, Landslide &amp; Shelter Mapping</p>
       </div>
-    </aside>
-  </main>
 
-  <footer class="site-footer">
-    <span>Ormoc City DRRM WebGIS Capstone</span>
-    <span>Basemaps: OpenStreetMap &amp; Esri World Imagery</span>
-  </footer>
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div id="kpi-shelters" class="kpi-value kpi-safe">0</div>
+          <div class="kpi-label">EVACUATION HUBS</div>
+          <div id="kpi-shelter-note" class="kpi-sub">Designated safe sites</div>
+        </div>
+        <div class="kpi-card">
+          <div id="kpi-hazards" class="kpi-value kpi-danger">0</div>
+          <div class="kpi-label">HAZARD ZONES</div>
+          <div id="kpi-hazard-note" class="kpi-sub">Flood &amp; landslide points</div>
+        </div>
+      </div>
+
+      <section class="panel">
+        <h2>LAYER &amp; RISK FILTERS</h2>
+
+        <label class="field-label" for="search-input">Search Barangay / Site</label>
+        <input
+          id="search-input"
+          type="text"
+          placeholder="e.g., Anilao, Tongonan, Superdome..."
+        />
+
+        <label class="field-label" for="sector-select">Area / Sector</label>
+        <select id="sector-select">
+          <option value="ALL">All Areas (Ormoc City)</option>
+          <option value="FLOOD">Flood Zones Only</option>
+          <option value="LANDSLIDE">Landslide Zones Only</option>
+          <option value="SHELTER">Evacuation Centers Only</option>
+        </select>
+
+        <div class="filter-checks">
+          <label class="check-row">
+            <input type="checkbox" id="filter-evac" checked />
+            <span class="dot dot-blue"></span>
+            <span>Evacuation Centers (Safe Zones)</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" id="filter-high" checked />
+            <span class="dot dot-red"></span>
+            <span>High Risk Hazards</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" id="filter-moderate" checked />
+            <span class="dot dot-orange"></span>
+            <span>Moderate Risk Hazards</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" id="filter-low" checked />
+            <span class="dot dot-green"></span>
+            <span>Low Risk Hazards</span>
+          </label>
+          <label class="check-row">
+            <input type="checkbox" id="filter-ref" checked />
+            <span class="dot dot-purple"></span>
+            <span>Reference Point (Ormoc City Hall)</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>NEAREST SAFE SHELTER TOOL</h2>
+        <p class="panel-help">
+          Click any Hazard Zone on the map or select one below to find the nearest Evacuation Center.
+        </p>
+        <label class="field-label" for="hazard-select">Select Hazard Zone</label>
+        <select id="hazard-select">
+          <option value="">-- Select a Hazard Zone --</option>
+        </select>
+        <div id="nearest-result" class="nearest-result">
+          No hazard selected yet.
+        </div>
+      </section>
+
+      <section class="panel sites-panel">
+        <div class="sites-header">
+          <h2>VISIBLE SITES (<span id="visible-count">0</span>)</h2>
+          <span id="status-text" class="status-mini">Loading...</span>
+        </div>
+        <ul id="sites-list" class="sites-list"></ul>
+      </section>
+    </aside>
+
+    <main class="map-stage">
+      <div id="map"></div>
+
+      <div class="floating-legend" aria-label="Map Legend">
+        <div class="legend-title">MAP LEGEND</div>
+        <div class="legend-item"><span class="dot dot-blue"></span> Evacuation Center</div>
+        <div class="legend-item"><span class="dot dot-red"></span> High Risk Hazard</div>
+        <div class="legend-item"><span class="dot dot-orange"></span> Moderate Risk Hazard</div>
+        <div class="legend-item"><span class="dot dot-green"></span> Low Risk Hazard</div>
+        <div class="legend-item"><span class="dot dot-purple"></span> Ormoc City Hall (Ref)</div>
+        <div class="legend-item"><span class="line-sample"></span> Nearest Shelter Route</div>
+      </div>
+    </main>
+  </div>
 
   <script
     src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
